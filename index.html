@@ -121,18 +121,24 @@
           LET’S HAVE A CHAT
         </h2>
 
-        <form class="space-y-6">
+        <form id="contact-form" class="space-y-6">
 
           <input type="text"
+                 name="name"
                  placeholder="YOUR NAME"
+                 required
                  class="w-full p-4 rounded-lg bg-[#0D1117] text-white placeholder-[#8892B0] focus:outline-none focus:ring-2 focus:ring-[#E3FF6A]" />
 
           <input type="email"
+                 name="email"
                  placeholder="EMAIL ADDRESS"
+                 required
                  class="w-full p-4 rounded-lg bg-[#0D1117] text-white placeholder-[#8892B0] focus:outline-none focus:ring-2 focus:ring-[#E3FF6A]" />
 
           <textarea rows="4"
+                    name="message"
                     placeholder="CHAT HERE"
+                    required
                     class="w-full p-4 rounded-lg bg-[#0D1117] text-white placeholder-[#8892B0] resize-none focus:outline-none focus:ring-2 focus:ring-[#E3FF6A]">
           </textarea>
 

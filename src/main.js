@@ -1,8 +1,10 @@
 import './style.css'
+import emailjs from '@emailjs/browser';
 import { habilidades } from './habilidades.js';
 import { proyectos } from './proyectos.js';
+emailjs.init("mhDJoTBoZHpr118vn");
 document.addEventListener('DOMContentLoaded', () => {
-  // Carga habilidades dinámicamente
+  // Habilidades
  const skillsGrid = document.querySelector('#skills-grid');
   habilidades.forEach(skill => {
     const div = document.createElement('div');
@@ -15,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     skillsGrid.appendChild(div);
   });
 
-  // Carga proyectos dinámicamente
+  // projectos
   const projectsGrid = document.getElementById('projects-grid');
   proyectos.forEach(project => {
     const article = document.createElement('article');
@@ -43,6 +45,28 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Toggle menú
   const menuToggle = document.getElementById('menu-toggle');
-  const menu = document.querySelector('nav ul');
+  const menu = document.getElementById('nav-menu');
   menuToggle.addEventListener('click', () => menu.classList.toggle('hidden'));
+  
+    // Formulario de contacto
+  const form = document.querySelector("#contact-form");
+
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      emailjs.sendForm(
+        "service_2bt366e",
+        "template_on7ci7g",
+        this
+      )
+      .then(() => {
+        alert("Mensaje enviado correctamente ");
+        form.reset();
+      })
+      .catch(error => {
+        console.error("Error:", error);
+      });
+    });
+  }
 });
