@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Front End Developer</title>
+  
+</head>
+
+<body class="min-h-screen text-white bg-linear-to-br from-[#1E293B] to-[#0D1117]">
+
+  <!-- HEADER -->
+  <header class="w-full fixed top-0 bg-[#0D1117]/80 backdrop-blur-md z-50 border-b border-white/5">
+    <nav class="max-w-7xl mx-auto flex justify-between items-center px-6 py-5">
+      <div class="text-xl font-bold text-highlight">DevPortfolio</div>
+
+      <ul id="nav-menu" class="hidden md:flex gap-8 text-sm font-medium">
+        <li><a href="#about" class="hover:text-highlight transition">About</a></li>
+        <li><a href="#skills" class="hover:text-highlight transition">Skills</a></li>
+        <li><a href="#projects" class="hover:text-highlight transition">Projects</a></li>
+      </ul>
+
+      <a href="#contact" class="bg-[#E3FF6A] text-black px-5 py-2 rounded-full font-semibold hover:opacity-90 transition">
+        Contact
+      </a>
+
+      <button id="menu-toggle" class="md:hidden text-highlight text-2xl">☰</button>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="pt-40 md:pt-48">
+
+    <!-- HERO -->
+    <section class="min-h-screen flex items-center justify-center">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center px-6">
+
+        <div>
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+            I’m <span class="text-highlight">Citlalli Ahumada</span><br />
+            Web Developer
+          </h1>
+
+          <p class="mt-6 text-[#8892B0] max-w-md">
+            I design and develop modern web applications with a focus on clean code,
+            performance, and great user experience.
+          </p>
+
+          <a href="#projects"
+             class="inline-block mt-8 bg-[#E3FF6A] text-black px-6 py-3 rounded-full font-semibold hover:opacity-90 transition">
+            My Projects
+          </a>
+        </div>
+
+        <div class="flex justify-center">
+          <img src="/assets/profile.jpeg"
+               alt="Developer photo"
+               class="w-56 md:w-64 rounded-2xl shadow-2xl object-cover" />
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24">
+      <div class="bg-[#1E293B] max-w-5xl mx-auto text-center px-8 py-12 rounded-2xl shadow-lg">
+        <h2 class="text-3xl font-bold text-highlight mb-6">Who Am I?</h2>
+        <p class="text-[#8892B0] max-w-3xl mx-auto leading-relaxed">
+          Desarrolladora web en formación , con base sólida en SQL , Python , PowerBi y Gestión de tecnologías . Con más de 6 años de experiencia 
+          en procesos de automatización , cuentas por cobrar , manejo de cartera así como y digitalización de flujos de trabajo en entornos globales.
+          Análisis en transformación de negocios , buscando siempre solución visuales funcionales para la compañía . Cuento con un 
+          enfoque actual en el desarrollo de interfaces modernas utilizando HTML, CSS , vercel y Github.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-24">
+      <div class="max-w-6xl mx-auto px-6">
+
+        <h2 class="text-3xl font-bold text-center text-highlight mb-16">
+          My Skills
+        </h2>
+
+        <!-- GRID dinámico -->
+        <div id="skills-grid"
+             class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
+        </div>
+
+        <!-- EXPERIENCE CARD -->
+        <div class="bg-[#1E293B] rounded-2xl p-10 flex flex-col items-center text-center shadow-xl max-w-sm mx-auto">
+          <span class="text-5xl font-bold text-highlight">1+</span>
+          <p class="text-[#8892B0] mt-3">Years Experience</p>
+
+          <a href="/assets/CV-Citlalli-Ahumada.pdf"
+             target="_blank"
+             class="mt-6 bg-[#E3FF6A] text-black px-6 py-3 rounded-full font-semibold hover:opacity-90 transition">
+            Download CV
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-12">Projects</h2>
+
+   <div id="projects-grid" class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+    </div>
+
+  </div>
+</section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-24 flex justify-center items-center">
+      <div class="w-full max-w-xl bg-[#1E293B] rounded-2xl p-10 shadow-2xl">
+
+        <h2 class="text-2xl font-bold text-center text-highlight mb-10">
+          LET’S HAVE A CHAT
+        </h2>
+
+        <form class="space-y-6">
+
+          <input type="text"
+                 placeholder="YOUR NAME"
+                 class="w-full p-4 rounded-lg bg-[#0D1117] text-white placeholder-[#8892B0] focus:outline-none focus:ring-2 focus:ring-[#E3FF6A]" />
+
+          <input type="email"
+                 placeholder="EMAIL ADDRESS"
+                 class="w-full p-4 rounded-lg bg-[#0D1117] text-white placeholder-[#8892B0] focus:outline-none focus:ring-2 focus:ring-[#E3FF6A]" />
+
+          <textarea rows="4"
+                    placeholder="CHAT HERE"
+                    class="w-full p-4 rounded-lg bg-[#0D1117] text-white placeholder-[#8892B0] resize-none focus:outline-none focus:ring-2 focus:ring-[#E3FF6A]">
+          </textarea>
+
+          <button type="submit"
+                  class="w-full bg-[#E3FF6A] text-black py-3 rounded-full font-semibold hover:opacity-90 transition">
+            SUBMIT HERE
+          </button>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
